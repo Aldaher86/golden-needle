@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الإبرة الذهبية</title>
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* استخدمت خطوط النظام الافتراضية لضمان الظهور */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0b0b;
+            color: white;
+            direction: rtl;
+            text-align: center;
+        }
+
+        nav {
+            background: #000;
+            padding: 20px;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .gold-text { color: #d4af37; }
+
+        .hero {
+            padding: 100px 20px;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1593032465171-8f7c91d1c8f1?q=80&w=1000');
+            background-size: cover;
+        }
+
+        .btn {
+            background: #d4af37;
+            color: black;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .models {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 15px;
+            width: 280px;
+            overflow: hidden;
+        }
+
+        .card img { width: 100%; height: 350px; object-fit: cover; }
+        .card p { padding: 15px; font-weight: bold; }
+
+        footer { padding: 40px; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1 class="gold-text">الإبرة الذهبية</h1>
+    </nav>
+
+    <div class="hero">
+        <h2>أناقتك تبدأ من هنا</h2>
+        <p>شاهد تصميمك المثالي قبل البدء في الخياطة</p>
+        <a href="#upload" class="btn">ابدأ التجربة الآن</a>
+    </div>
+
+    <div class="models">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1594932224010-74f43a083526?q=80&w=500">
+            <p>كلاسيك ملكي</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598808503746-f34c53b20ef3?q=80&w=500">
+            <p>سليم فيت عصري</p>
+        </div>
+    </div>
+
+    <div id="upload" style="padding: 60px 20px;">
+        <h3>ارفع صورتك الشخصية</h3>
+        <p>ليتم دمج التصميم عليها افتراضياً</p>
+        <input type="file" id="up" style="margin-top:20px;">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة - الإبرة الذهبية</p>
+    </footer>
+
+</body>
+</html>
